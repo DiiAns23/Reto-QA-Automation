@@ -1,0 +1,6 @@
+"Story","Title","Result","Date","Stability","Duration (s)"
+"Gestion de Usuarios en ReqRes API","Listar usuarios exitosamente","SUCCESS","2026-01-21T08:50:37.4175949-06:00[America/Guatemala]","0.0","16.06"
+"Gestion de Usuarios en ReqRes API","Registrar un nuevo usuario exitosamente","SUCCESS","2026-01-21T08:50:53.5516068-06:00[America/Guatemala]","0.0","3.09"
+"Gestion de Usuarios en ReqRes API","Intentar registrar un usuario sin datos obligatorios","SUCCESS","2026-01-21T08:50:56.6930714-06:00[America/Guatemala]","0.0","2.48"
+"Gestion de Usuarios en ReqRes API","Actualizar informacion de un usuario existente","SUCCESS","2026-01-21T08:50:59.211929-06:00[America/Guatemala]","0.0","3.6"
+"Gestion de Usuarios en ReqRes API","Eliminar un usuario exitosamente","SUCCESS","2026-01-21T08:51:02.8585421-06:00[America/Guatemala]","0.0","3.02"
